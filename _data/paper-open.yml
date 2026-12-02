@@ -82,7 +82,6 @@
   preprint: https://doi.org/10.1101/2023.07.05.23292245
 "10.1371/journal.pgph.0005120":
   preprint: https://doi.org/10.1101/2025.03.04.25323088
-  pending: true
   open_review: true
   registered: https://osf.io/cd4qa
 "10.1098/rsfs.2025.0007":
@@ -162,8 +161,6 @@
   code: https://github.com/sbfnk/measles.katanga
 "10.64898/2026.09.21.26363521":
   code: https://github.com/epiENGAGE/Within-host-time-delay-paper
-"10.64898/2026.02.23.26346887":
-  code: https://github.com/CDCgov/wastewater-informed-covid-forecasting
 "10.48550/arxiv.2606.07129":
   code: https://github.com/epiforecasts/evalvariantnowcasthub
 "10.1098/rspb.2020.1405":
@@ -179,3 +176,6 @@
   open_review: https://www.nature.com/articles/s44528-026-00009-2/peer-review
 "10.1111/rssa.12974":
   pending: true
+"10.1371/journal.pone.0363541":
+  code: https://github.com/CDCgov/wastewater-informed-covid-forecasting
+  preprint: https://doi.org/10.64898/2026.02.23.26346887
