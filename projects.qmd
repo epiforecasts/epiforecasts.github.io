@@ -109,3 +109,7 @@ projects %>%
   { knitr::knit_child(text = unlist(.), quiet = TRUE) } %>%
   cat(sep = "\n")
 ```
+
+::: {.ordering-note}
+Projects are sorted by GitHub stars, most first. Projects with no commits in the past 12 months are not shown.
+:::

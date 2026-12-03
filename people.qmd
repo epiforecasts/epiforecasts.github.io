@@ -55,3 +55,7 @@ former_team <- team[setdiff(names(team), names(current_team))] |>
 
 ```{r, file = here::here("snippets", "gantt_chart.R"), fig.height = 6, message = FALSE}
 ```
+
+::: {.ordering-note}
+Team members are listed by when they first joined the group, longest-standing first.
+:::

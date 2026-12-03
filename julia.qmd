@@ -24,3 +24,7 @@ packages <- julia_packages()
 hex_wall(packages)
 render_packages(packages)
 ```
+
+::: {.ordering-note}
+Packages are sorted by GitHub stars, most first. Packages with no commits in the past 24 months are not shown.
+:::
