@@ -1,11 +1,11 @@
 team <- fs::dir_ls("_data/team", regexp = "\\w+\\-\\w+\\.yml") |>
   purrr::map(yaml::read_yaml)
 
-# Put Seb first (group leader)
-team <- c(
-  team[which(purrr::map(team, "name") == "Sebastian Funk")],
-  team[-which(purrr::map(team, "name") == "Sebastian Funk")]
-)
+# Longest-standing members first, by the start of their earliest position
+first_start <- purrr::map_vec(team, \(x) {
+  min(as.Date(purrr::map_chr(x$position, \(y) as.character(y$start))))
+})
+team <- team[order(first_start)]
 
 ## keep current team members
 current_team <- team |>

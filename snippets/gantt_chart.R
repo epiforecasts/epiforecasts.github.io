@@ -9,12 +9,6 @@ roles <- c("Staff", "PhD", "Visitor")
 team <- fs::dir_ls("_data/team", regexp = "\\w+\\-\\w+\\.yml") |>
   purrr::map(yaml::read_yaml)
 
-# Put Seb first (group leader)
-team <- c(
-  team[which(purrr::map(team, "name") == "Sebastian Funk")],
-  team[-which(purrr::map(team, "name") == "Sebastian Funk")]
-)
-
 ## Convert to data frame
 df <- team |>
   purrr::map_df(\(x) {
