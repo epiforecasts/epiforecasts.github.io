@@ -1,10 +1,10 @@
 ---
 title: "R packages"
 description: |
-  R packages created and maintained by the group
+  R packages developed and maintained by the group
 ---
 
-Reusable tools and packages created and maintained by the group. We also write [Julia packages](julia.qmd). See also our [ongoing projects](projects.qmd) and [publications](pubs.qmd).
+Reusable tools and packages developed and maintained by the group. We also write [Julia packages](julia.qmd). See also our [ongoing projects](projects.qmd) and [publications](pubs.qmd).
 
 Most packages are on CRAN. The rest can be installed from our [r-universe](https://epiforecasts.r-universe.dev):
 
