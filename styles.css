@@ -80,15 +80,12 @@
 /* Package hex logos.
    The site has a light and a dark theme, so a sticker whose own tone
    matches the current ground loses its edges. The ring follows the alpha channel
-   and outlines the hex in whichever direction the ground needs; the plate keeps
-   the logos on a common tile so the column reads as a column. */
+   and outlines the hex in whichever direction the ground needs. */
 :root {
-  --hex-plate: #eef1f5;
   --hex-ring: rgba(28, 37, 48, 0.38);
 }
 
 body.quarto-dark {
-  --hex-plate: #1c2638;
   --hex-ring: rgba(255, 255, 255, 0.42);
 }
 
@@ -104,13 +101,10 @@ body.quarto-dark {
 
 .pkg-logo {
   flex: 0 0 auto;
-  width: 78px;
+  width: 66px;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 6px;
-  border-radius: 8px;
-  background: var(--hex-plate);
 }
 
 .pkg-logo img {
@@ -122,7 +116,7 @@ body.quarto-dark {
 
 @media (max-width: 575px) {
   .pkg-logo {
-    width: 60px;
+    width: 48px;
   }
 }
 
