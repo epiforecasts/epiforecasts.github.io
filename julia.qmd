@@ -1,10 +1,10 @@
 ---
 title: "Julia packages"
 description: |
-  Julia packages maintained by the group
+  Julia packages created and maintained by the group
 ---
 
-Julia packages maintained by the group, some of them as part of [EpiAware](https://epiaware.org). We also write [R packages](software.qmd). See also our [ongoing projects](projects.qmd) and [publications](pubs.qmd).
+Julia packages created and maintained by the group, some of them as part of [EpiAware](https://epiaware.org). We also write [R packages](software.qmd). See also our [ongoing projects](projects.qmd) and [publications](pubs.qmd).
 
 Packages in the Julia General registry install by name. The rest install from GitHub:
 
