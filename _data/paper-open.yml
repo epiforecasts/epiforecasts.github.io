@@ -168,8 +168,6 @@
 "10.1093/infdis/jiad254":
   code: https://github.com/hiroaki-murayama/MPX_depletion_susceptibles
   preprint: https://doi.org/10.1101/2022.11.14.22282286
-"10.1101/2024.04.17.24305832":
-  code: https://github.com/toshiakiasakura/projection_of_mpox_in_Asia
 "10.1098/rsif.2020.1014":
   preprint: https://doi.org/10.1101/2020.11.06.20226969
 "10.1038/s44528-026-00009-2":
@@ -179,3 +177,6 @@
 "10.1371/journal.pone.0363541":
   code: https://github.com/CDCgov/wastewater-informed-covid-forecasting
   preprint: https://doi.org/10.64898/2026.02.23.26346887
+"10.2471/blt.24.291815":
+  code: https://github.com/toshiakiasakura/projection_of_mpox_in_Asia
+  preprint: https://doi.org/10.1101/2024.04.17.24305832
