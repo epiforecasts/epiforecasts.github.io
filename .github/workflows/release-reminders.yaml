@@ -105,8 +105,15 @@ jobs:
             # and closed, which means the maintainers are not releasing yet
             MONTH=$(date +'%B %Y')
             CUTOFF=$(date -d '60 days ago' +%Y-%m-%d)
-            EXISTING=$(gh issue list --repo "$repo" --state all --search 'in:title "Release reminder"' --json title,state,createdAt \
-              --jq "[.[] | select((.title | test(\"Release reminder\")) and (.state == \"OPEN\" or .createdAt >= \"$CUTOFF\"))] | length" 2>/dev/null || echo "0")
+            # List issues rather than search them: search returns nothing for
+            # repos outside the app token's scope. If the lookup fails, skip
+            # the repo instead of risking a duplicate.
+            if ! REMINDERS=$(gh api --paginate "repos/$repo/issues?state=all&creator=epiforecasts-workflows%5Bbot%5D&per_page=100" \
+              --jq ".[] | select((.title | test(\"Release reminder\")) and (.state == \"open\" or .created_at >= \"$CUTOFF\")) | .number"); then
+              echo "  Could not look up existing reminders, skipping"
+              continue
+            fi
+            EXISTING=$(echo "$REMINDERS" | grep -c . || true)
             if [ "$EXISTING" != "0" ]; then
               echo "  Release reminder open or recently closed, skipping"
               continue
